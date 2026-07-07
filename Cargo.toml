@@ -1,0 +1,11 @@
+[package]
+name = "halve"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+description = "An interface for referencing and operating over exactly half of a value"
+homepage = "https://github.com/Wtoll/halve"
+repository = "https://github.com/Wtoll/halve"
+
+[dependencies]
